@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publier un trajet Valve</title>
+    <link rel="stylesheet" href="css/css/forms.css">
+    <link rel="stylesheet" href="css/css/header.css">
+    <link rel="stylesheet" href="css/css/footer.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo-block">
+            <img src="./img/Valve_logo.svg.png" alt="logo Valve">
+            <div>
+                <p class="header-tagline">Annonce ton trajet en deux minutes</p>
+                <small>Valve Mobility</small>
+            </div>
+        </div>
+        <nav class="header-nav">
+            <a href="index.html">Accueil</a>
+            <a href="covoiturage.html">Covoiturage</a>
+            <a href="location.html">Location</a>
+            <a href="signalement.html">Signalement</a>
+        </nav>
+        <div class="header-actions">
+            <a class="header-link-button" href="./covoiturage.html">Voir les trajets</a>
+            <a class="home-button" href="index.html">Accueil</a>
+        </div>
+    </header>
+
+    <main class="form-page">
+        <section class="form-hero">
+            <div>
+                <p class="eyebrow">Covoiturage</p>
+                <h1>Publie une annonce, remplis les places restantes</h1>
+                <p>
+                    Indique ton point de départ, la destination, le véhicule et les horaires. Les étudiants près de Lille
+                    reçoivent ton annonce en priorité et peuvent réserver directement avec toi.
+                </p>
+            </div>
+            <div class="hero-stats">
+                <p class="stat-title">Votre trajets partagés</p>
+                <div class="stat-row">
+                    <strong>24h</strong>
+                    <span>de visibilité moyenne</span>
+                </div>
+                <div class="stat-row">
+                    <strong>94%</strong>
+                    <span>de réponses en moins d'une heure</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-card">
+            <h2>Infos du trajet</h2>
+            <form name="form_covoit" class="form-stack">
+                <div class="field-grid">
+                    <label for="nom-covoit">Nom complet</label>
+                    <input id="nom-covoit" name="nom" type="text" placeholder="Marine Dupont" required>
+
+                    <label for="prenom-covoit">Prénom</label>
+                    <input id="prenom-covoit" name="prenom" type="text" placeholder="Aurélien" required>
+
+                    <label for="tel-covoit">Téléphone</label>
+                    <input id="tel-covoit" name="telephone" type="tel" placeholder="0765123456" required>
+
+                    <label for="email-covoit">Email</label>
+                    <input id="email-covoit" name="email" type="email" placeholder="ton@email.fr" required>
+                </div>
+
+                <div class="field-grid">
+                    <label for="depart-covoit">Départ</label>
+                    <input id="depart-covoit" name="depart" type="text" placeholder="Cité Scientifique, Lille" required>
+
+                    <label for="arrivee-covoit">Arrivée</label>
+                    <input id="arrivee-covoit" name="arrivee" type="text" placeholder="Campus Valve" required>
+                </div>
+
+                <div class="field-grid">
+                    <label for="date-covoit">Date &amp; heure</label>
+                    <input id="date-covoit" name="datetime" type="datetime-local" required>
+
+                    <label for="places-covoit">Nombre de places</label>
+                    <input id="places-covoit" name="places" type="number" min="1" max="8" required>
+                </div>
+
+                <div class="field-grid">
+                    <label for="vehicule-covoit">Type de véhicule</label>
+                    <select id="vehicule-covoit" name="vehicule" required>
+                        <option value="">Sélectionne un modèle</option>
+                        <option value="citadine">Citadine</option>
+                        <option value="compacte">Compacte</option>
+                        <option value="suv">SUV</option>
+                    </select>
+
+                    <label for="prix-covoit">Participation (€)</label>
+                    <input id="prix-covoit" name="prix" type="number" min="0" placeholder="Ex: 6">
+                </div>
+
+                <label for="message-covoit">Détails complémentaires</label>
+                <textarea id="message-covoit" name="notes" rows="4" placeholder="Indique les éventuelles pauses, la climatisation, etc."></textarea>
+
+                <button type="submit" class="submit-button">Publier l'annonce</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer_container">
+            <h1>Valve Corporation</h1>
+            <div class="footer_section">
+                <h2>Contact</h2>
+                <ul>
+                    <li><a href="#">People</a></li>
+                    <li><a href="#">Press Inquiries</a></li>
+                </ul>
+            </div>
+            <div class="footer_section">
+                <h2>Stuff</h2>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Steam Partners</a></li>
+                    <li><a href="#">Publications</a></li>
+                </ul>
+            </div>
+            <div class="footer_section">
+                <h2>More Stuff</h2>
+                <ul>
+                    <li><a href="#">Site Terms of Use</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Legal</a></li>
+                </ul>
+            </div>
+            <img src="img/steam_logo_footer.png" alt="Steam logo">
+            <img src="img/steamworks_logo_footer.png" alt="Steamworks logo">
+        </div>
+    </footer>
+</body>
+</html>

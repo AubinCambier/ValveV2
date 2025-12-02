@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demande de location Valve</title>
+    <link rel="stylesheet" href="css/css/forms.css">
+    <link rel="stylesheet" href="css/css/header.css">
+    <link rel="stylesheet" href="css/css/footer.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo-block">
+            <img src="./img/Valve_logo.svg.png" alt="logo Valve">
+            <div>
+                <p class="header-tagline">Choisis un véhicule et personnalise ton séjour</p>
+                <small>Valve Mobility</small>
+            </div>
+        </div>
+        <nav class="header-nav">
+            <a href="index.html">Accueil</a>
+            <a href="covoiturage.html">Covoiturage</a>
+            <a href="location.html">Location</a>
+            <a href="signalement.html">Signalement</a>
+        </nav>
+        <div class="header-actions">
+            <a class="header-link-button" href="./location.html">Voir la flotte</a>
+            <a class="home-button" href="index.html">Accueil</a>
+        </div>
+    </header>
+
+    <main class="form-page">
+        <section class="form-hero">
+            <div>
+                <p class="eyebrow">Location longue durée</p>
+                <h1>Prépare ta réservation avec les équipes Valve</h1>
+                <p>
+                    Précise ton trajet, la durée de location, les options souhaitées et notre équipe te confirme la
+                    disponibilité sous un délai court. Toutes nos voitures sont inspectées avant chaque départ.
+                </p>
+            </div>
+            <div class="hero-stats">
+                <p class="stat-title">Services inclus</p>
+                <div class="stat-row">
+                    <strong>Assistance</strong>
+                    <span>24/7 sur route</span>
+                </div>
+                <div class="stat-row">
+                    <strong>Kit</strong>
+                    <span>GPS + siège enfant</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-card">
+            <h2>Détails de location</h2>
+            <form name="form_location" class="form-stack">
+                <div class="field-grid">
+                    <label for="nom-location">Nom complet</label>
+                    <input id="nom-location" name="nom" type="text" placeholder="Camille Martin" required>
+
+                    <label for="prenom-location">Prénom</label>
+                    <input id="prenom-location" name="prenom" type="text" placeholder="Léo" required>
+                </div>
+
+                <div class="field-grid">
+                    <label for="tel-location">Téléphone</label>
+                    <input id="tel-location" name="telephone" type="tel" placeholder="07 65 43 21 09" required>
+
+                    <label for="email-location">Email</label>
+                    <input id="email-location" name="email" type="email" placeholder="exemple@mail.fr" required>
+                </div>
+
+                <div class="field-grid">
+                    <label for="depart-location">Point de départ</label>
+                    <input id="depart-location" name="depart" type="text" placeholder="Lille centre" required>
+
+                    <label for="arrivee-location">Destination</label>
+                    <input id="arrivee-location" name="arrivee" type="text" placeholder="Paris La Défense">
+                </div>
+
+                <div class="field-grid">
+                    <label for="start-location">Début</label>
+                    <input id="start-location" name="debut" type="datetime-local" required>
+
+                    <label for="end-location">Fin</label>
+                    <input id="end-location" name="fin" type="datetime-local" required>
+                </div>
+
+                <div class="field-grid">
+                    <label for="vehicule-location">Modèle demandé</label>
+                    <select id="vehicule-location" name="vehicule">
+                        <option value="">Choisis une catégorie</option>
+                        <option value="citadine">Citadine</option>
+                        <option value="berline">Berline</option>
+                        <option value="suv">SUV</option>
+                        <option value="utilitaire">Utilitaire</option>
+                    </select>
+
+                    <label for="options-location">Options</label>
+                    <input id="options-location" name="options" type="text" placeholder="GPS, siège bébé...">
+                </div>
+
+                <label for="message-location">Commentaire</label>
+                <textarea id="message-location" name="notes" rows="4" placeholder="Précise les conditions spéciales, le nombre de kilomètres prévu..."></textarea>
+
+                <button type="submit" class="submit-button">Envoyer la demande</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer_container">
+            <h1>Valve Corporation</h1>
+            <div class="footer_section">
+                <h2>Contact</h2>
+                <ul>
+                    <li><a href="#">People</a></li>
+                    <li><a href="#">Press Inquiries</a></li>
+                </ul>
+            </div>
+            <div class="footer_section">
+                <h2>Stuff</h2>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Steam Partners</a></li>
+                    <li><a href="#">Publications</a></li>
+                </ul>
+            </div>
+            <div class="footer_section">
+                <h2>More Stuff</h2>
+                <ul>
+                    <li><a href="#">Site Terms of Use</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Legal</a></li>
+                </ul>
+            </div>
+            <img src="img/steam_logo_footer.png" alt="Steam logo">
+            <img src="img/steamworks_logo_footer.png" alt="Steamworks logo">
+        </div>
+    </footer>
+</body>
+</html>

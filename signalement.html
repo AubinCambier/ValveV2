@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signalement Valve</title>
+    <link rel="stylesheet" href="css/css/forms.css">
+    <link rel="stylesheet" href="css/css/header.css">
+    <link rel="stylesheet" href="css/css/footer.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo-block">
+            <img src="./img/Valve_logo.svg.png" alt="logo Valve">
+            <div>
+                <p class="header-tagline">Signale un incident ou une amélioration</p>
+                <small>Valve Mobility</small>
+            </div>
+        </div>
+        <nav class="header-nav">
+            <a href="index.html">Accueil</a>
+            <a href="covoiturage.html">Covoiturage</a>
+            <a href="location.html">Location</a>
+            <a href="signalement.html">Signalement</a>
+        </nav>
+        <div class="header-actions">
+            <a class="header-link-button" href="./covoiturage.html">Voir les trajets</a>
+            <a class="home-button" href="index.html">Accueil</a>
+        </div>
+    </header>
+
+    <main class="form-page">
+        <section class="form-hero">
+            <div>
+                <p class="eyebrow">Signalement</p>
+                <h1>Fais-nous remonter une situation pour agir rapidement</h1>
+                <p>
+                    Que ce soit un souci de véhicule, une remarque sur une annonce ou un besoin urgent, décris-nous
+                    la situation pour que notre équipe Valve intervienne.
+                </p>
+            </div>
+            <div class="hero-stats">
+                <p class="stat-title">Engagements</p>
+                <div class="stat-row">
+                    <strong>100%</strong>
+                    <span>analyse sous 48h</span>
+                </div>
+                <div class="stat-row">
+                    <strong>0€</strong>
+                    <span>interventions gratuites</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-card">
+            <h2>Détails du signalement</h2>
+            <form name="form_signalement" class="form-stack">
+                <div class="field-grid">
+                    <label for="nom-signalement">Nom complet</label>
+                    <input id="nom-signalement" name="nom" type="text" placeholder="Alexandre Dupuis" required>
+
+                    <label for="prenom-signalement">Prénom</label>
+                    <input id="prenom-signalement" name="prenom" type="text" placeholder="Aurélie" required>
+                </div>
+
+                <div class="field-grid">
+                    <label for="tel-signalement">Téléphone</label>
+                    <input id="tel-signalement" name="telephone" type="tel" placeholder="07 65 43 21 09">
+
+                    <label for="email-signalement">Email</label>
+                    <input id="email-signalement" name="email" type="email" placeholder="contact@mail.fr">
+                </div>
+
+                <label for="type-signalement">Type de signalement</label>
+                <select id="type-signalement" name="type">
+                    <option value="">Choisis une option</option>
+                    <option value="vehicle">Problème véhicule</option>
+                    <option value="annonce">Annonce abusive</option>
+                    <option value="autre">Autre</option>
+                </select>
+
+                <label for="description-signalement">Description</label>
+                <textarea id="description-signalement" name="description" rows="5" placeholder="Décris ce qui s'est passé, où et quand."></textarea>
+
+                <label for="localisation-signalement">Localisation</label>
+                <input id="localisation-signalement" name="localisation" type="text" placeholder="Gare Lille Flandres">
+
+                <button type="submit" class="submit-button">Envoyer le signalement</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer_container">
+            <h1>Valve Corporation</h1>
+            <div class="footer_section">
+                <h2>Contact</h2>
+                <ul>
+                    <li><a href="#">People</a></li>
+                    <li><a href="#">Press Inquiries</a></li>
+                </ul>
+            </div>
+            <div class="footer_section">
+                <h2>Stuff</h2>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Steam Partners</a></li>
+                    <li><a href="#">Publications</a></li>
+                </ul>
+            </div>
+            <div class="footer_section">
+                <h2>More Stuff</h2>
+                <ul>
+                    <li><a href="#">Site Terms of Use</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Legal</a></li>
+                </ul>
+            </div>
+            <img src="img/steam_logo_footer.png" alt="Steam logo">
+            <img src="img/steamworks_logo_footer.png" alt="Steamworks logo">
+        </div>
+    </footer>
+</body>
+</html>
